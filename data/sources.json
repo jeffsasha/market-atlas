@@ -1970,5 +1970,11 @@
       "crypto",
       "backtest"
     ]
+  },
+  {
+    "full_name": "Merrymen-Labs/merrymen",
+    "categories": [
+      "ai-agents"
+    ]
   }
 ]
