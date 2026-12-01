@@ -1976,5 +1976,12 @@
     "categories": [
       "ai-agents"
     ]
+  },
+  {
+    "full_name": "davidalmeida90/glassbench",
+    "categories": [
+      "backtest",
+      "ai-agents"
+    ]
   }
 ]
