@@ -1983,5 +1983,21 @@
       "backtest",
       "ai-agents"
     ]
+  },
+  {
+    "full_name": "msmahdinejad/iran-bourse-mcp",
+    "categories": [
+      "ai-agents",
+      "us-equity"
+    ],
+    "mcp": {
+      "path": "README.md",
+      "topics": [
+        "Finance"
+      ],
+      "transport": "unknown",
+      "auth": "unknown",
+      "publisher_status": "community"
+    }
   }
 ]
