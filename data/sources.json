@@ -2015,5 +2015,11 @@
       "auth": "unknown",
       "publisher_status": "community"
     }
+  },
+  {
+    "full_name": "LechGrzelak/QuantFinanceBook",
+    "categories": [
+      "quant"
+    ]
   }
 ]
