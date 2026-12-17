@@ -2099,5 +2099,12 @@
       "auth": "unknown",
       "publisher_status": "community"
     }
+  },
+  {
+    "full_name": "jangviktor-web/a-stock-data-quant",
+    "categories": [
+      "backtest",
+      "ta"
+    ]
   }
 ]
