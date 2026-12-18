@@ -2106,5 +2106,37 @@
       "backtest",
       "ta"
     ]
+  },
+  {
+    "full_name": "yyexee/ai-stock-screener",
+    "categories": [
+      "ai-agents",
+      "us-equity"
+    ],
+    "mcp": {
+      "path": "README.md",
+      "topics": [
+        "Finance"
+      ],
+      "transport": "unknown",
+      "auth": "unknown",
+      "publisher_status": "community"
+    }
+  },
+  {
+    "full_name": "zeeekh35k/ai-trading-agent",
+    "categories": [
+      "backtest",
+      "risk"
+    ],
+    "mcp": {
+      "path": "README.md",
+      "topics": [
+        "Finance"
+      ],
+      "transport": "unknown",
+      "auth": "unknown",
+      "publisher_status": "community"
+    }
   }
 ]
