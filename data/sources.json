@@ -2138,5 +2138,19 @@
       "auth": "unknown",
       "publisher_status": "community"
     }
+  },
+  {
+    "full_name": "zeeekh35k/stock-signals",
+    "categories": [
+      "ai-agents",
+      "us-equity"
+    ]
+  },
+  {
+    "full_name": "bharinosha/stock-research",
+    "categories": [
+      "derivatives",
+      "ai-agents"
+    ]
   }
 ]
