@@ -2166,5 +2166,21 @@
       "ai-agents",
       "us-equity"
     ]
+  },
+  {
+    "full_name": "JerBouma/FinanceToolkit",
+    "categories": [
+      "derivatives",
+      "risk"
+    ],
+    "mcp": {
+      "path": "README.md",
+      "topics": [
+        "Finance"
+      ],
+      "transport": "unknown",
+      "auth": "unknown",
+      "publisher_status": "community"
+    }
   }
 ]
