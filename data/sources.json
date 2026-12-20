@@ -2152,5 +2152,19 @@
       "derivatives",
       "ai-agents"
     ]
+  },
+  {
+    "full_name": "kkkano/FinSight",
+    "categories": [
+      "ai-agents",
+      "us-equity"
+    ]
+  },
+  {
+    "full_name": "voyager67/JaneStreet-Agentic-Skills",
+    "categories": [
+      "ai-agents",
+      "us-equity"
+    ]
   }
 ]
