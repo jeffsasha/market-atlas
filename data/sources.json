@@ -2182,5 +2182,12 @@
       "auth": "unknown",
       "publisher_status": "community"
     }
+  },
+  {
+    "full_name": "Naton1/printer",
+    "categories": [
+      "crypto",
+      "derivatives"
+    ]
   }
 ]
