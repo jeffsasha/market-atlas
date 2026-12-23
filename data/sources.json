@@ -2205,5 +2205,12 @@
       "auth": "unknown",
       "publisher_status": "community"
     }
+  },
+  {
+    "full_name": "maxdeg0/opus-5.6",
+    "categories": [
+      "risk",
+      "ai-agents"
+    ]
   }
 ]
