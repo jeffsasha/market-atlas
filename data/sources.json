@@ -2189,5 +2189,21 @@
       "crypto",
       "derivatives"
     ]
+  },
+  {
+    "full_name": "netanelavr/trading-mcp",
+    "categories": [
+      "ai-agents",
+      "us-equity"
+    ],
+    "mcp": {
+      "path": "README.md",
+      "topics": [
+        "Finance"
+      ],
+      "transport": "unknown",
+      "auth": "unknown",
+      "publisher_status": "community"
+    }
   }
 ]
