@@ -9,23 +9,23 @@
       "html_url": "https://github.com/anthropics/skills",
       "homepage": "",
       "language": "Python",
-      "stars": 212505,
+      "stars": 212522,
       "forks": 24780,
-      "open_issues": 1691,
+      "open_issues": 1692,
       "license_spdx": null,
       "topics": [
         "agent-skills"
       ],
       "created_at": "2025-09-22T15:53:31Z",
       "pushed_at": "2026-12-22T19:50:01Z",
-      "updated_at": "2026-12-26T20:04:11Z",
+      "updated_at": "2026-12-26T21:58:50Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 3052,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": true,
       "is_mcp": false,
       "skills": [
@@ -40,7 +40,7 @@
           "source_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/xlsx/SKILL.md",
           "source_ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
           "source_sha": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         }
       ]
     },
@@ -53,8 +53,8 @@
       "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "homepage": "https://dsa.zhulinsen.tech",
       "language": "Python",
-      "stars": 78807,
-      "forks": 60427,
+      "stars": 78812,
+      "forks": 60428,
       "open_issues": 52,
       "license_spdx": "MIT",
       "topics": [
@@ -76,11 +76,11 @@
       ],
       "created_at": "2026-01-10T06:43:20Z",
       "pushed_at": "2026-12-26T16:23:58Z",
-      "updated_at": "2026-12-26T19:34:30Z",
+      "updated_at": "2026-12-26T21:43:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/42829555?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 1254,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -98,7 +98,7 @@
       "html_url": "https://github.com/openbq-org/OpenBB",
       "homepage": "https://openbb.co",
       "language": "Python",
-      "stars": 76997,
+      "stars": 77001,
       "forks": 8093,
       "open_issues": 147,
       "license_spdx": "NOASSERTION",
@@ -119,15 +119,15 @@
       ],
       "created_at": "2020-12-20T10:46:38Z",
       "pushed_at": "2026-11-29T20:31:11Z",
-      "updated_at": "2026-12-26T19:42:41Z",
+      "updated_at": "2026-12-26T21:51:49Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/328144346?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 483,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -141,22 +141,22 @@
       "html_url": "https://github.com/virattt/ai-hedge-fund",
       "homepage": null,
       "language": "Python",
-      "stars": 65289,
+      "stars": 65290,
       "forks": 11445,
       "open_issues": 198,
       "license_spdx": "MIT",
       "topics": [],
       "created_at": "2024-11-29T16:30:01Z",
       "pushed_at": "2026-12-08T18:12:37Z",
-      "updated_at": "2026-12-26T18:50:24Z",
+      "updated_at": "2026-12-26T22:03:05Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/901795?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 128,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -170,8 +170,8 @@
       "html_url": "https://github.com/freqtrade/freqtrade",
       "homepage": "https://www.freqtrade.io",
       "language": "Python",
-      "stars": 58398,
-      "forks": 12017,
+      "stars": 58399,
+      "forks": 12016,
       "open_issues": 29,
       "license_spdx": "GPL-3.0",
       "topics": [
@@ -187,11 +187,11 @@
       ],
       "created_at": "2017-05-17T23:48:53Z",
       "pushed_at": "2026-12-26T13:16:38Z",
-      "updated_at": "2026-12-26T20:03:45Z",
+      "updated_at": "2026-12-26T22:03:40Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/37536846?v=4",
       "category": "crypto",
-      "stars_growth_7d": 329,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -209,8 +209,8 @@
       "html_url": "https://github.com/microsoft/qlib",
       "homepage": "https://qlib.readthedocs.io/en/latest/",
       "language": "Python",
-      "stars": 51476,
-      "forks": 8126,
+      "stars": 51480,
+      "forks": 8127,
       "open_issues": 577,
       "license_spdx": "MIT",
       "topics": [
@@ -235,15 +235,15 @@
       ],
       "created_at": "2020-08-14T06:46:00Z",
       "pushed_at": "2026-12-09T12:44:03Z",
-      "updated_at": "2026-12-26T19:13:59Z",
+      "updated_at": "2026-12-26T22:03:04Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "category": "quant",
-      "stars_growth_7d": 303,
+      "stars_growth_7d": null,
       "categories": [
         "quant",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -257,7 +257,7 @@
       "html_url": "https://github.com/ccxt/ccxt",
       "homepage": "https://docs.ccxt.com",
       "language": "Python",
-      "stars": 45386,
+      "stars": 45385,
       "forks": 9081,
       "open_issues": 896,
       "license_spdx": "MIT",
@@ -284,11 +284,11 @@
       ],
       "created_at": "2017-05-14T15:41:56Z",
       "pushed_at": "2026-12-26T16:44:47Z",
-      "updated_at": "2026-12-26T19:05:38Z",
+      "updated_at": "2026-12-26T22:04:15Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/31901609?v=4",
       "category": "crypto",
-      "stars_growth_7d": 120,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -306,23 +306,23 @@
       "html_url": "https://github.com/anthropics/financial-services",
       "homepage": null,
       "language": "Python",
-      "stars": 42279,
-      "forks": 5955,
+      "stars": 42281,
+      "forks": 5956,
       "open_issues": 262,
       "license_spdx": "Apache-2.0",
       "topics": [],
       "created_at": "2026-02-23T19:24:50Z",
       "pushed_at": "2026-11-30T17:11:37Z",
-      "updated_at": "2026-12-26T18:55:10Z",
+      "updated_at": "2026-12-26T21:59:12Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 311,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity",
         "portfolio"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": true,
       "is_mcp": false,
       "skills": [
@@ -337,7 +337,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/dcf-model/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "2bb3ed672ab2fa76f8820ee919b158a67dc6df10e7052eeb661599140a9a2494",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "comps-analysis",
@@ -350,7 +350,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/comps-analysis/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "2d49d9d694297da6ca3b084564ce10ed496f4ff21f275dae6b6c50d7b4dd889a",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "3-statement-model",
@@ -363,7 +363,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/3-statement-model/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "bc2aeb423a3cc9e6ab973dcc4e3c6682427c751e20d8b3a0eec057eab67b1e83",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "lbo-model",
@@ -376,7 +376,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/lbo-model/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "19749a568d6960137a2e0b83a2ac2215bf45c54d94a042626678e0bc955aaca7",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "earnings-analysis",
@@ -389,7 +389,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/equity-research/skills/earnings-analysis/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "4db857c27a53141b6ebc38ec9ee7f0020dec59cab084ae6753e53366d118c8ee",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "sector-overview",
@@ -402,7 +402,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/equity-research/skills/sector-overview/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "8d4b7b47c3fe1591bde0a4260b1ffbe489e7ddbe3eddd3dbeb046ce29f315608",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "portfolio-monitoring",
@@ -415,7 +415,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/private-equity/skills/portfolio-monitoring/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "7a3b7bbd66109e334b39d7c154d2f6375b7501671c06fccab206bb2bcd345640",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "dd-checklist",
@@ -428,7 +428,7 @@
           "source_url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/private-equity/skills/dd-checklist/SKILL.md",
           "source_ref": "18162e3e891fc005e5e44523e392e73a1a202da8",
           "source_sha": "f2a8210587b7595fa642e8457b197ede9fa2ce4eb9f71bb25a26e7d707eddf8c",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         }
       ]
     },
@@ -441,22 +441,22 @@
       "html_url": "https://github.com/anthropics/knowledge-work-plugins",
       "homepage": null,
       "language": "Python",
-      "stars": 38658,
+      "stars": 38660,
       "forks": 4370,
       "open_issues": 210,
       "license_spdx": "Apache-2.0",
       "topics": [],
       "created_at": "2026-01-23T20:11:54Z",
       "pushed_at": "2026-12-18T19:16:27Z",
-      "updated_at": "2026-12-26T19:56:26Z",
+      "updated_at": "2026-12-26T20:51:52Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 225,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": true,
       "is_mcp": false,
       "skills": [
@@ -471,7 +471,7 @@
           "source_url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/financial-statements/SKILL.md",
           "source_ref": "cda82fc853026cda5cfac488ea6d931cf5c89859",
           "source_sha": "1a9ba1cc85495eef32fa250b8a4c05e4854430af574a290b855f919dbb557dfc",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "variance-analysis",
@@ -484,7 +484,7 @@
           "source_url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md",
           "source_ref": "cda82fc853026cda5cfac488ea6d931cf5c89859",
           "source_sha": "467db7de3fb118550d013409254e2d4a9f87385a661e154655bf3431919b0ba1",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "reconciliation",
@@ -497,7 +497,7 @@
           "source_url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/reconciliation/SKILL.md",
           "source_ref": "cda82fc853026cda5cfac488ea6d931cf5c89859",
           "source_sha": "aa17e90539f4d4d84130c910c7f527236bfaa71977c4c03493c8e8e515ddeea6",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         }
       ]
     },
@@ -511,8 +511,8 @@
       "homepage": "https://wilsonfreitas.github.io/awesome-quant/",
       "language": "Python",
       "stars": 31817,
-      "forks": 4695,
-      "open_issues": 560,
+      "forks": 4699,
+      "open_issues": 563,
       "license_spdx": null,
       "topics": [
         "algorithmic-trading-engine",
@@ -541,12 +541,12 @@
       "updated_at": "2026-12-26T18:02:39Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1583922?v=4",
       "category": "ta",
-      "stars_growth_7d": 441,
+      "stars_growth_7d": null,
       "categories": [
         "ta",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -560,7 +560,7 @@
       "html_url": "https://github.com/ranaroussi/yfinance",
       "homepage": "https://ranaroussi.github.io/yfinance",
       "language": "Python",
-      "stars": 26266,
+      "stars": 26267,
       "forks": 3589,
       "open_issues": 131,
       "license_spdx": "Apache-2.0",
@@ -576,15 +576,15 @@
       ],
       "created_at": "2017-05-21T10:16:15Z",
       "pushed_at": "2026-12-23T22:17:48Z",
-      "updated_at": "2026-12-26T19:05:51Z",
+      "updated_at": "2026-12-26T20:32:28Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1185458?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 67,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -598,7 +598,7 @@
       "html_url": "https://github.com/mementum/backtrader",
       "homepage": "https://www.backtrader.com",
       "language": "Python",
-      "stars": 23978,
+      "stars": 23979,
       "forks": 5337,
       "open_issues": 66,
       "license_spdx": "GPL-3.0",
@@ -610,14 +610,14 @@
       ],
       "created_at": "2015-01-10T07:14:52Z",
       "pushed_at": "2024-08-19T17:47:36Z",
-      "updated_at": "2026-12-26T19:10:26Z",
+      "updated_at": "2026-12-26T21:41:43Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/5713511?v=4",
       "category": "backtest",
-      "stars_growth_7d": 39,
+      "stars_growth_7d": null,
       "categories": [
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -631,7 +631,7 @@
       "html_url": "https://github.com/akfamily/akshare",
       "homepage": "https://akshare.akfamily.xyz",
       "language": "Python",
-      "stars": 23917,
+      "stars": 23918,
       "forks": 3645,
       "open_issues": 1,
       "license_spdx": "MIT",
@@ -659,14 +659,14 @@
       ],
       "created_at": "2019-10-01T07:34:12Z",
       "pushed_at": "2026-12-26T06:35:48Z",
-      "updated_at": "2026-12-26T19:18:24Z",
+      "updated_at": "2026-12-26T21:34:21Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/91018023?v=4",
       "category": "findata",
-      "stars_growth_7d": 121,
+      "stars_growth_7d": null,
       "categories": [
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -680,7 +680,7 @@
       "html_url": "https://github.com/QuantConnect/Lean",
       "homepage": "https://lean.io",
       "language": "C#",
-      "stars": 23177,
+      "stars": 23179,
       "forks": 5570,
       "open_issues": 391,
       "license_spdx": "Apache-2.0",
@@ -703,11 +703,11 @@
       ],
       "created_at": "2014-11-28T04:20:19Z",
       "pushed_at": "2026-12-24T15:46:39Z",
-      "updated_at": "2026-12-26T19:10:26Z",
+      "updated_at": "2026-12-26T21:41:56Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/3912814?v=4",
       "category": "quant",
-      "stars_growth_7d": 103,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -725,7 +725,7 @@
       "html_url": "https://github.com/stefan-jansen/machine-learning-for-trading",
       "homepage": "https://ml4trading.io",
       "language": "Jupyter Notebook",
-      "stars": 22737,
+      "stars": 22738,
       "forks": 5916,
       "open_issues": 0,
       "license_spdx": "MIT",
@@ -751,15 +751,15 @@
       ],
       "created_at": "2018-05-09T12:33:08Z",
       "pushed_at": "2026-12-24T14:54:24Z",
-      "updated_at": "2026-12-26T19:20:54Z",
+      "updated_at": "2026-12-26T21:48:38Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/4275885?v=4",
       "category": "quant",
-      "stars_growth_7d": 237,
+      "stars_growth_7d": null,
       "categories": [
         "quant",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -773,7 +773,7 @@
       "html_url": "https://github.com/hummingbot/hummingbot",
       "homepage": "https://hummingbot.org",
       "language": "Python",
-      "stars": 21899,
+      "stars": 21901,
       "forks": 5242,
       "open_issues": 190,
       "license_spdx": "Apache-2.0",
@@ -800,11 +800,11 @@
       ],
       "created_at": "2019-04-02T21:41:52Z",
       "pushed_at": "2026-12-24T12:38:57Z",
-      "updated_at": "2026-12-26T19:10:24Z",
+      "updated_at": "2026-12-26T21:49:45Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/88165212?v=4",
       "category": "crypto",
-      "stars_growth_7d": 116,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -837,8 +837,8 @@
       "updated_at": "2026-12-26T12:56:39Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1393215?v=4",
       "category": "quant",
-      "stars_growth_7d": 19,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -855,9 +855,9 @@
       "html_url": "https://github.com/AI4Finance-Foundation/FinRL",
       "homepage": "https://finrl.ai",
       "language": "Jupyter Notebook",
-      "stars": 17399,
-      "forks": 3704,
-      "open_issues": 334,
+      "stars": 17401,
+      "forks": 3705,
+      "open_issues": 336,
       "license_spdx": "MIT",
       "topics": [
         "algorithmic-trading",
@@ -877,15 +877,15 @@
       ],
       "created_at": "2020-07-26T13:18:16Z",
       "pushed_at": "2026-12-15T23:10:08Z",
-      "updated_at": "2026-12-26T16:22:17Z",
+      "updated_at": "2026-12-26T21:33:33Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/68813910?v=4",
       "category": "quant",
-      "stars_growth_7d": 58,
+      "stars_growth_7d": null,
       "categories": [
         "quant",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -899,8 +899,8 @@
       "html_url": "https://github.com/goldmansachs/gs-quant",
       "homepage": "https://developer.gs.com/discover/products/gs-quant/",
       "language": "Python",
-      "stars": 15057,
-      "forks": 2119,
+      "stars": 15082,
+      "forks": 2124,
       "open_issues": 112,
       "license_spdx": "Apache-2.0",
       "topics": [
@@ -912,15 +912,15 @@
       ],
       "created_at": "2018-12-14T21:10:40Z",
       "pushed_at": "2026-12-16T11:50:21Z",
-      "updated_at": "2026-12-26T20:04:19Z",
+      "updated_at": "2026-12-26T22:05:14Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1268489?v=4",
       "category": "derivatives",
-      "stars_growth_7d": 279,
+      "stars_growth_7d": null,
       "categories": [
         "derivatives",
         "risk"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -965,12 +965,12 @@
       "updated_at": "2026-12-26T19:15:10Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/306676008?v=4",
       "category": "crypto",
-      "stars_growth_7d": 184,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1001,11 +1001,11 @@
       "updated_at": "2026-12-26T19:03:49Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/21127168?v=4",
       "category": "ta",
-      "stars_growth_7d": 33,
+      "stars_growth_7d": null,
       "categories": [
         "ta"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1019,7 +1019,7 @@
       "html_url": "https://github.com/StockSharp/StockSharp",
       "homepage": "https://stocksharp.com",
       "language": "C#",
-      "stars": 11315,
+      "stars": 11316,
       "forks": 2346,
       "open_issues": 3,
       "license_spdx": "NOASSERTION",
@@ -1047,11 +1047,11 @@
       ],
       "created_at": "2014-12-08T07:53:44Z",
       "pushed_at": "2026-12-25T16:51:08Z",
-      "updated_at": "2026-12-26T19:50:45Z",
+      "updated_at": "2026-12-26T21:10:02Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/10113234?v=4",
       "category": "crypto",
-      "stars_growth_7d": 41,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1094,12 +1094,12 @@
       "updated_at": "2026-12-26T19:03:45Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/2664108?v=4",
       "category": "backtest",
-      "stars_growth_7d": 110,
+      "stars_growth_7d": null,
       "categories": [
         "backtest",
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1113,7 +1113,7 @@
       "html_url": "https://github.com/kernc/backtesting.py",
       "homepage": "https://kernc.github.io/backtesting.py/",
       "language": "Python",
-      "stars": 9505,
+      "stars": 9506,
       "forks": 1634,
       "open_issues": 131,
       "license_spdx": "AGPL-3.0",
@@ -1141,14 +1141,14 @@
       ],
       "created_at": "2019-01-02T03:11:32Z",
       "pushed_at": "2026-08-05T12:39:16Z",
-      "updated_at": "2026-12-26T19:18:53Z",
+      "updated_at": "2026-12-26T21:35:56Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/684364?v=4",
       "category": "backtest",
-      "stars_growth_7d": 81,
+      "stars_growth_7d": null,
       "categories": [
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1193,8 +1193,8 @@
       "updated_at": "2026-12-26T09:20:13Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/44895627?v=4",
       "category": "crypto",
-      "stars_growth_7d": 26,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1224,12 +1224,12 @@
       "updated_at": "2026-12-26T14:53:46Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/170560?v=4",
       "category": "derivatives",
-      "stars_growth_7d": 31,
+      "stars_growth_7d": null,
       "categories": [
         "derivatives",
         "risk"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1274,11 +1274,11 @@
       "updated_at": "2026-12-26T18:05:54Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/50926847?v=4",
       "category": "derivatives",
-      "stars_growth_7d": 211,
+      "stars_growth_7d": null,
       "categories": [
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1313,8 +1313,8 @@
       "updated_at": "2026-12-26T07:36:51Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/13045878?v=4",
       "category": "backtest",
-      "stars_growth_7d": 21,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1354,12 +1354,12 @@
       "updated_at": "2026-12-26T19:02:20Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/167784574?v=4",
       "category": "risk",
-      "stars_growth_7d": 20,
+      "stars_growth_7d": null,
       "categories": [
         "risk",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1396,8 +1396,8 @@
       "updated_at": "2026-12-26T16:23:28Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/242826734?v=4",
       "category": "portfolio",
-      "stars_growth_7d": 27,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1445,8 +1445,8 @@
       "updated_at": "2026-12-26T19:10:25Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/33465981?v=4",
       "category": "crypto",
-      "stars_growth_7d": 16,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1487,11 +1487,11 @@
       "updated_at": "2026-12-26T04:20:24Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1342004?v=4",
       "category": "quant",
-      "stars_growth_7d": 115,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1507,7 +1507,7 @@
       "language": "Python",
       "stars": 5687,
       "forks": 683,
-      "open_issues": 4,
+      "open_issues": 2,
       "license_spdx": "MIT",
       "topics": [
         "algorithmic-trading",
@@ -1532,7 +1532,7 @@
         "valuation"
       ],
       "created_at": "2019-04-08T11:44:25Z",
-      "pushed_at": "2026-12-26T16:48:08Z",
+      "pushed_at": "2026-12-26T21:54:51Z",
       "updated_at": "2026-12-26T19:05:04Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/46355364?v=4",
       "category": "derivatives",
@@ -1541,13 +1541,13 @@
         "derivatives",
         "risk"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/JerBouma/FinanceToolkit/blob/98a105e7c7fc27e7cb2f205cdfe39634da008350/README.md",
       "mcp_source_ref": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
       "mcp_source_sha": "7c4c68e641303a63ed68465e5fb4531988a911a0de648346ad10720ebd1b51d5",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics and macroeconomics from 30+ sources, every formula written out and documented. Includes a MCP server for Claude, ChatGPT, Gemini, Grok and more.",
       "mcp_topics": [
         "Finance"
@@ -1594,11 +1594,11 @@
       "updated_at": "2026-12-26T12:55:10Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/4375209?v=4",
       "category": "ta",
-      "stars_growth_7d": 16,
+      "stars_growth_7d": null,
       "categories": [
         "ta"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1643,8 +1643,8 @@
       "updated_at": "2026-12-26T18:42:22Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/61527316?v=4",
       "category": "portfolio",
-      "stars_growth_7d": 33,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1672,8 +1672,8 @@
       "updated_at": "2026-12-26T18:53:31Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1163917?v=4",
       "category": "quant",
-      "stars_growth_7d": 3,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1704,11 +1704,11 @@
       "updated_at": "2026-12-26T15:28:41Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/67217001?v=4",
       "category": "quant",
-      "stars_growth_7d": 26,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1722,7 +1722,7 @@
       "html_url": "https://github.com/quantopian/alphalens",
       "homepage": "http://quantopian.github.io/alphalens",
       "language": "Jupyter Notebook",
-      "stars": 4548,
+      "stars": 4549,
       "forks": 1377,
       "open_issues": 50,
       "license_spdx": "Apache-2.0",
@@ -1736,14 +1736,14 @@
       ],
       "created_at": "2016-06-03T21:49:15Z",
       "pushed_at": "2024-02-12T06:44:22Z",
-      "updated_at": "2026-12-25T04:00:38Z",
+      "updated_at": "2026-12-26T20:15:14Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1393215?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1780,8 +1780,8 @@
       "updated_at": "2026-12-25T10:20:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/49424748?v=4",
       "category": "backtest",
-      "stars_growth_7d": 6,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1818,11 +1818,11 @@
       "updated_at": "2026-12-26T06:54:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/16865473?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 9,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1856,8 +1856,8 @@
       "updated_at": "2026-12-26T08:45:55Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1145161?v=4",
       "category": "backtest",
-      "stars_growth_7d": 18,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1903,8 +1903,8 @@
       "updated_at": "2026-12-26T15:56:45Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/328665?v=4",
       "category": "crypto",
-      "stars_growth_7d": 13,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "categories": [
@@ -1943,12 +1943,12 @@
       "updated_at": "2026-12-26T20:00:15Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/273911275?v=4",
       "category": "derivatives",
-      "stars_growth_7d": 103,
+      "stars_growth_7d": null,
       "categories": [
         "derivatives",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1972,11 +1972,11 @@
       "updated_at": "2026-12-26T06:27:16Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/14984085?v=4",
       "category": "quant",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -1990,7 +1990,7 @@
       "html_url": "https://github.com/LLMQuant/quant-mind",
       "homepage": "http://llmquantdata.com/",
       "language": "Python",
-      "stars": 3316,
+      "stars": 3317,
       "forks": 529,
       "open_issues": 27,
       "license_spdx": "MIT",
@@ -2008,14 +2008,14 @@
       ],
       "created_at": "2025-03-14T02:51:22Z",
       "pushed_at": "2026-08-15T07:49:16Z",
-      "updated_at": "2026-12-26T01:04:25Z",
+      "updated_at": "2026-12-26T21:04:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/67217001?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 11,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2030,7 +2030,7 @@
       "homepage": "https://www.cloddsbot.com",
       "language": "TypeScript",
       "stars": 3202,
-      "forks": 410,
+      "forks": 409,
       "open_issues": 63,
       "license_spdx": "MIT",
       "topics": [
@@ -2060,12 +2060,12 @@
       "updated_at": "2026-12-26T19:43:06Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/193760801?v=4",
       "category": "crypto",
-      "stars_growth_7d": 21,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2101,11 +2101,11 @@
       "updated_at": "2026-12-26T15:56:23Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/111880472?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 10,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2129,11 +2129,11 @@
       "updated_at": "2026-12-25T07:30:48Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/16008406?v=4",
       "category": "quant",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2162,11 +2162,11 @@
       "updated_at": "2026-12-26T14:03:44Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/91018023?v=4",
       "category": "backtest",
-      "stars_growth_7d": 31,
+      "stars_growth_7d": null,
       "categories": [
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2208,12 +2208,12 @@
       "updated_at": "2026-12-25T18:13:43Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/17442431?v=4",
       "category": "sentiment",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "sentiment",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2242,11 +2242,11 @@
       "updated_at": "2026-12-19T18:18:07Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/20174034?v=4",
       "category": "crypto",
-      "stars_growth_7d": -1,
+      "stars_growth_7d": null,
       "categories": [
         "crypto"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2285,12 +2285,12 @@
       "updated_at": "2026-12-26T12:39:41Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/32915015?v=4",
       "category": "crypto",
-      "stars_growth_7d": 25,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ta"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2332,15 +2332,15 @@
       ],
       "created_at": "2020-09-10T10:00:16Z",
       "pushed_at": "2026-12-26T17:48:06Z",
-      "updated_at": "2026-12-26T18:40:24Z",
+      "updated_at": "2026-12-26T20:33:06Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/71040415?v=4",
       "category": "crypto",
-      "stars_growth_7d": 36,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2364,19 +2364,19 @@
       "updated_at": "2026-12-26T14:33:40Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/202291166?v=4",
       "category": "findata",
-      "stars_growth_7d": 5,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "us-equity",
         "crypto"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/financial-datasets/mcp-server/blob/08e7a3dbb949d3d99bbd6d6f3a22e5f02973ec58/README.md",
       "mcp_source_ref": "08e7a3dbb949d3d99bbd6d6f3a22e5f02973ec58",
       "mcp_source_sha": "294479df1523015450b84b226b0c38fc2f3b75a966897cb3de56176b96451e23",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Financial statements, equity prices, company news, and crypto prices from Financial Datasets.",
       "mcp_topics": [
         "Finance",
@@ -2407,11 +2407,11 @@
       "updated_at": "2026-12-26T12:31:07Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/56258180?v=4",
       "category": "sentiment",
-      "stars_growth_7d": 13,
+      "stars_growth_7d": null,
       "categories": [
         "sentiment"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2450,12 +2450,12 @@
       "updated_at": "2026-12-26T14:08:15Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/59013545?v=4",
       "category": "crypto",
-      "stars_growth_7d": 7,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2487,11 +2487,11 @@
       "updated_at": "2026-12-26T07:35:21Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1185458?v=4",
       "category": "backtest",
-      "stars_growth_7d": -1,
+      "stars_growth_7d": null,
       "categories": [
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2535,12 +2535,12 @@
       "updated_at": "2026-12-26T03:55:23Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/4218171?v=4",
       "category": "ta",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "ta",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2578,12 +2578,12 @@
       "updated_at": "2026-12-25T11:45:39Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/26493921?v=4",
       "category": "crypto",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2607,11 +2607,11 @@
       "updated_at": "2026-12-26T17:01:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/10974906?v=4",
       "category": "quant",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2650,11 +2650,11 @@
       "updated_at": "2026-12-26T16:48:25Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/92302656?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 16,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2678,11 +2678,11 @@
       "updated_at": "2026-12-26T15:56:28Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/130180636?v=4",
       "category": "quant",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2720,11 +2720,11 @@
       "updated_at": "2026-12-25T06:11:02Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/63152017?v=4",
       "category": "derivatives",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2760,11 +2760,11 @@
       "updated_at": "2026-12-21T20:24:34Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/53793927?v=4",
       "category": "us-equity",
-      "stars_growth_7d": -2,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2809,12 +2809,12 @@
       "updated_at": "2026-12-26T18:35:41Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/7071656?v=4",
       "category": "crypto",
-      "stars_growth_7d": 5,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2838,11 +2838,11 @@
       "updated_at": "2026-12-26T06:54:44Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/10974906?v=4",
       "category": "quant",
-      "stars_growth_7d": -1,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2866,11 +2866,11 @@
       "updated_at": "2026-12-25T16:21:07Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/6069180?v=4",
       "category": "quant",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2903,12 +2903,12 @@
       "updated_at": "2026-12-24T11:21:03Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/806717?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 6,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2943,11 +2943,11 @@
       "updated_at": "2026-12-25T13:44:14Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/6442502?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -2990,11 +2990,11 @@
       "updated_at": "2026-12-25T01:54:14Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/40283320?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3010,7 +3010,7 @@
       "language": "C#",
       "stars": 1267,
       "forks": 286,
-      "open_issues": 100,
+      "open_issues": 104,
       "license_spdx": "Apache-2.0",
       "topics": [
         "algorithmic-trading",
@@ -3032,16 +3032,16 @@
         "technical-indicators"
       ],
       "created_at": "2019-12-29T05:18:07Z",
-      "pushed_at": "2026-12-26T20:05:40Z",
+      "pushed_at": "2026-12-26T20:26:39Z",
       "updated_at": "2026-12-23T21:29:58Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/126683003?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3086,12 +3086,12 @@
       "updated_at": "2026-12-23T19:28:52Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/43323067?v=4",
       "category": "backtest",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "backtest",
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3105,7 +3105,7 @@
       "html_url": "https://github.com/alpacahq/alpaca-mcp-server",
       "homepage": "https://alpaca.markets/algotrading",
       "language": "Python",
-      "stars": 1231,
+      "stars": 1232,
       "forks": 402,
       "open_issues": 27,
       "license_spdx": "MIT",
@@ -3123,22 +3123,22 @@
       ],
       "created_at": "2025-06-03T17:09:19Z",
       "pushed_at": "2026-11-24T14:51:51Z",
-      "updated_at": "2026-12-26T16:55:16Z",
+      "updated_at": "2026-12-26T20:27:36Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/30398729?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 33,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity",
         "crypto",
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/alpacahq/alpaca-mcp-server/blob/9daa38cc41d2327467b8dd83cceb06b457074cbc/README.md",
       "mcp_source_ref": "9daa38cc41d2327467b8dd83cceb06b457074cbc",
       "mcp_source_sha": "0f52cb9f51a74d0fad1438a7c2e212889a41a487ec59a82bd19526ebce7fc100",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Stock, options, and crypto market data, portfolio access, and order management through Alpaca.",
       "mcp_topics": [
         "Finance",
@@ -3188,18 +3188,18 @@
       "updated_at": "2026-12-26T18:46:26Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/4157988?v=4",
       "category": "sentiment",
-      "stars_growth_7d": 90,
+      "stars_growth_7d": null,
       "categories": [
         "sentiment",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/komako-workshop/digital-oracle/blob/db086afb13c1265ee4e9069879a400e720a6e5a3/README.md",
       "mcp_source_ref": "db086afb13c1265ee4e9069879a400e720a6e5a3",
       "mcp_source_sha": "e1a533b027a1c00efce599eb01cde018727deea90af4c13e77cab58f6991a1a7",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kalshi, FRED, CFTC, GPU & LLM prices, Shanghai gold premium, shipping & more).",
       "mcp_topics": [
         "Finance"
@@ -3229,11 +3229,11 @@
       "updated_at": "2026-12-23T08:38:44Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1425753?v=4",
       "category": "quant",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3270,11 +3270,11 @@
       "updated_at": "2026-12-20T18:53:59Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/152370606?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3302,11 +3302,11 @@
       "updated_at": "2026-12-26T12:57:25Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1161607?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3330,11 +3330,11 @@
       "updated_at": "2026-12-24T18:41:18Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/17961138?v=4",
       "category": "quant",
-      "stars_growth_7d": 5,
+      "stars_growth_7d": null,
       "categories": [
         "quant"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3367,12 +3367,12 @@
       "updated_at": "2026-12-26T13:07:23Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/3996229?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3405,17 +3405,17 @@
       "updated_at": "2026-12-25T13:59:27Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/57926750?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 12,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/ariadng/metatrader-mcp-server/blob/bd2ff591e32cb492fafefe74221d502dd78b71ef/README.md",
       "mcp_source_ref": "bd2ff591e32cb492fafefe74221d502dd78b71ef",
       "mcp_source_sha": "3a241e322fc3f5cc4e895a43d255feb8da3f592117b169dcc45117fd676ca259",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Model Context Protocol (MCP) to enable AI LLMs to trade using MetaTrader platform",
       "mcp_topics": [
         "Finance"
@@ -3445,12 +3445,12 @@
       "updated_at": "2026-12-23T15:34:12Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/167489839?v=4",
       "category": "sentiment",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "sentiment",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3495,8 +3495,8 @@
       "updated_at": "2026-12-25T23:06:00Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/553618?v=4",
       "category": "backtest",
-      "stars_growth_7d": 1,
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "stars_growth_7d": null,
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "categories": [
@@ -3506,7 +3506,7 @@
       "mcp_source_url": "https://github.com/wshobson/maverick-mcp/blob/a6e17ace7cbbe30c3663623e47f6e710dc0425d3/README.md",
       "mcp_source_ref": "a6e17ace7cbbe30c3663623e47f6e710dc0425d3",
       "mcp_source_sha": "645366b054787e2b72357c0a1303ef6658b6cb9cfa4c0e387698b3e9b4773019",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Stock market MCP server with Yahoo Finance data for Claude, Codex, and Cursor. Look up options, earnings, and SEC filings, run stock screens and technical analysis, track a portfolio, and backtest trading strategies. Runs on your computer, and the core tools need no API key.",
       "mcp_topics": [
         "Finance"
@@ -3547,11 +3547,11 @@
       "updated_at": "2026-12-23T15:34:00Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/18521081?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3575,13 +3575,13 @@
       "updated_at": "2026-12-26T20:01:44Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/208560124?v=4",
       "category": "crypto",
-      "stars_growth_7d": 7,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "quant",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": true,
       "is_mcp": false,
       "skills": [
@@ -3596,7 +3596,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/coingecko-api/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "3f7a78243e9d90d2a28c7ab26eeedef557e9073599f02aef4e790ac5a6982ed1",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "defillama-api",
@@ -3609,7 +3609,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/defillama-api/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "78fecd91ca49784550182e40760037f9c20d2efbc4397b12f470896ad8fe0789",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "token-economics",
@@ -3622,7 +3622,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/token-economics/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "93e590cb585398f50ff891876aabdba80cf83e437c53827a31620904f9efdca9",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "portfolio-analytics",
@@ -3636,7 +3636,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/portfolio-analytics/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "ebaf91cd8678957eaa21f9298b178dc82baee2dfecf4458a5e91e1479265e849",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "risk-management",
@@ -3649,7 +3649,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/risk-management/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "cc7c016d080bed83eb5cca2e23d9d0ab767ea9abd215a77c51d86494c2438ec5",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "position-sizing",
@@ -3662,7 +3662,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/position-sizing/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "522a7c3de61d7b7edcf36c2ea36f58cb77fc827ee41420abd1e5bc96885d1e5a",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "vectorbt",
@@ -3675,7 +3675,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/vectorbt/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "1e35ad7dfa956a398ff75b24a7ca5ece1da631ea09767238db1389f43cb73511",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "walk-forward-validation",
@@ -3688,7 +3688,7 @@
           "source_url": "https://github.com/agiprolabs/claude-trading-skills/blob/981e1d736cdc02bdc1c55c74ec9224e956414706/skills/walk-forward-validation/SKILL.md",
           "source_ref": "981e1d736cdc02bdc1c55c74ec9224e956414706",
           "source_sha": "4b291994d2e4d68a5821122c4fcc2cf8ea9996f87b11a44eef8461a8a890b32f",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         }
       ]
     },
@@ -3723,11 +3723,11 @@
       "updated_at": "2026-12-25T07:59:42Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22629539?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 10,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3756,17 +3756,17 @@
       "updated_at": "2026-12-26T07:04:23Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/16689532?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/robcerda/monarch-mcp-server/blob/6ae1caa09298dc80085ea9d33dd1bc6435b35929/README.md",
       "mcp_source_ref": "6ae1caa09298dc80085ea9d33dd1bc6435b35929",
       "mcp_source_sha": "2d36e7d3573b69cfc88963227e3af1d8bb9b56d99a85465388527234f07cdf7f",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP Server for use with Monarch Money",
       "mcp_topics": [
         "Finance"
@@ -3812,12 +3812,12 @@
       "updated_at": "2026-12-26T17:02:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/14028094?v=4",
       "category": "crypto",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "risk"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3854,12 +3854,12 @@
       "updated_at": "2026-12-26T18:01:55Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/304454107?v=4",
       "category": "crypto",
-      "stars_growth_7d": 73,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -3892,18 +3892,18 @@
       "updated_at": "2026-12-17T20:38:19Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/191946194?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/massive-com/mcp_massive/blob/1e161a8c50b69bd467b092e0721e30908ab94eb6/README.md",
       "mcp_source_ref": "1e161a8c50b69bd467b092e0721e30908ab94eb6",
       "mcp_source_sha": "6f9010dc1ecd42585ae99ffab82859e24648656c2d5d171fd958e19ef9a04795",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "An MCP server for Massive.com Financial Market Data",
       "mcp_topics": [
         "Finance"
@@ -3945,65 +3945,18 @@
       "updated_at": "2026-12-25T04:06:43Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/10986064?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/stefanoamorelli/sec-edgar-mcp/blob/86646eb0e23f84eb2b2d1a793c888ad63a8a82bc/README.md",
       "mcp_source_ref": "86646eb0e23f84eb2b2d1a793c888ad63a8a82bc",
       "mcp_source_sha": "a938b83d46e4bb2fb5ed9000b768b2196e4bab43e6c3abaeea92e47cd8ba48ec",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A SEC EDGAR MCP (Model Context Protocol) Server",
-      "mcp_topics": [
-        "Finance"
-      ],
-      "mcp_transport": "unknown",
-      "mcp_auth": "unknown",
-      "mcp_status": "community",
-      "mcp_trading_warning": false,
-      "skills": []
-    },
-    {
-      "github_id": 961423058,
-      "owner": "Alex2Yang97",
-      "name": "yahoo-finance-mcp",
-      "full_name": "Alex2Yang97/yahoo-finance-mcp",
-      "description": "This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news.",
-      "html_url": "https://github.com/Alex2Yang97/yahoo-finance-mcp",
-      "homepage": "",
-      "language": "Python",
-      "stars": 380,
-      "forks": 175,
-      "open_issues": 12,
-      "license_spdx": "MIT",
-      "topics": [
-        "mcp",
-        "mcp-server",
-        "yahoo-finance",
-        "yfinance",
-        "yfinance-mcp"
-      ],
-      "created_at": "2025-04-06T13:48:09Z",
-      "pushed_at": "2026-09-19T13:00:47Z",
-      "updated_at": "2026-12-25T18:38:15Z",
-      "avatar_url": "https://avatars.githubusercontent.com/u/44308748?v=4",
-      "category": "derivatives",
-      "stars_growth_7d": 1,
-      "categories": [
-        "derivatives",
-        "sentiment"
-      ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
-      "has_skill_md": false,
-      "is_mcp": true,
-      "mcp_source_url": "https://github.com/Alex2Yang97/yahoo-finance-mcp/blob/b9c176547d3797b2196adeba0210ae67861ac589/README.md",
-      "mcp_source_ref": "b9c176547d3797b2196adeba0210ae67861ac589",
-      "mcp_source_sha": "3ef7faf2bc1d11f14857e528f4f5b73c796a0d72251c8ef7117c8cbd0a3a03e7",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
-      "mcp_description": "This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news.",
       "mcp_topics": [
         "Finance"
       ],
@@ -4022,7 +3975,7 @@
       "html_url": "https://github.com/L3iborisov07/goose-ai",
       "homepage": "https://l3iborisov07.github.io/goose-ai/",
       "language": "Rust",
-      "stars": 368,
+      "stars": 382,
       "forks": 0,
       "open_issues": 0,
       "license_spdx": "NOASSERTION",
@@ -4050,16 +4003,63 @@
       ],
       "created_at": "2026-12-22T22:58:14Z",
       "pushed_at": "2026-12-24T14:15:59Z",
-      "updated_at": "2026-12-26T20:02:32Z",
+      "updated_at": "2026-12-26T22:05:05Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/371994275?v=4",
       "category": "ai-agents",
       "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
+      "skills": []
+    },
+    {
+      "github_id": 961423058,
+      "owner": "Alex2Yang97",
+      "name": "yahoo-finance-mcp",
+      "full_name": "Alex2Yang97/yahoo-finance-mcp",
+      "description": "This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news.",
+      "html_url": "https://github.com/Alex2Yang97/yahoo-finance-mcp",
+      "homepage": "",
+      "language": "Python",
+      "stars": 380,
+      "forks": 175,
+      "open_issues": 12,
+      "license_spdx": "MIT",
+      "topics": [
+        "mcp",
+        "mcp-server",
+        "yahoo-finance",
+        "yfinance",
+        "yfinance-mcp"
+      ],
+      "created_at": "2025-04-06T13:48:09Z",
+      "pushed_at": "2026-09-19T13:00:47Z",
+      "updated_at": "2026-12-25T18:38:15Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44308748?v=4",
+      "category": "derivatives",
+      "stars_growth_7d": null,
+      "categories": [
+        "derivatives",
+        "sentiment"
+      ],
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
+      "has_skill_md": false,
+      "is_mcp": true,
+      "mcp_source_url": "https://github.com/Alex2Yang97/yahoo-finance-mcp/blob/b9c176547d3797b2196adeba0210ae67861ac589/README.md",
+      "mcp_source_ref": "b9c176547d3797b2196adeba0210ae67861ac589",
+      "mcp_source_sha": "3ef7faf2bc1d11f14857e528f4f5b73c796a0d72251c8ef7117c8cbd0a3a03e7",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
+      "mcp_description": "This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news.",
+      "mcp_topics": [
+        "Finance"
+      ],
+      "mcp_transport": "unknown",
+      "mcp_auth": "unknown",
+      "mcp_status": "community",
+      "mcp_trading_warning": false,
       "skills": []
     },
     {
@@ -4087,18 +4087,18 @@
       "updated_at": "2026-12-18T03:37:40Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/23114244?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/ferdousbhai/investor-agent/blob/265eb35cae9f0a78c0c1a17e60f82900fb146efc/README.md",
       "mcp_source_ref": "265eb35cae9f0a78c0c1a17e60f82900fb146efc",
       "mcp_source_sha": "1bd31ab82cc8fbd1d3b634378e34b3c3e91e990d5f5f56f069f68ac06d495ed7",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol server for building an investor agent",
       "mcp_topics": [
         "Finance"
@@ -4137,18 +4137,18 @@
       "updated_at": "2026-12-17T12:35:58Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/154864206?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/guangxiangdebizi/TradingAgents-MCPmode/blob/8806e3b5327b035b32e6d864b9afe6009f8103d4/README.md",
       "mcp_source_ref": "8806e3b5327b035b32e6d864b9afe6009f8103d4",
       "mcp_source_sha": "ab1845dc33bb054027243ba9e80b17f8f033f8be45612546c16eba3c0865ba90",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "TradingAgents-MCPmode 是一个创新的多智能体交易分析系统，集成了 Model Context Protocol (MCP) 工具，实现了智能化的股票分析和交易决策流程。系统通过多个专业化智能体的协作，提供全面的市场分析、投资建议和风险管理。",
       "mcp_topics": [
         "Finance"
@@ -4168,9 +4168,9 @@
       "html_url": "https://github.com/letehaha/moneymatter",
       "homepage": "https://moneymatter.app",
       "language": "TypeScript",
-      "stars": 343,
+      "stars": 344,
       "forks": 120,
-      "open_issues": 20,
+      "open_issues": 19,
       "license_spdx": "AGPL-3.0",
       "topics": [
         "budget",
@@ -4186,21 +4186,21 @@
         "self-hosted"
       ],
       "created_at": "2025-02-19T20:20:53Z",
-      "pushed_at": "2026-12-26T19:54:09Z",
-      "updated_at": "2026-12-26T09:31:10Z",
+      "pushed_at": "2026-12-26T20:11:32Z",
+      "updated_at": "2026-12-26T20:21:52Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/12257282?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 22,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
-      "mcp_source_url": "https://github.com/letehaha/moneymatter/blob/29d6b6176a60b8a3d3966b63d16caa3fd80c173b/README.md",
-      "mcp_source_ref": "29d6b6176a60b8a3d3966b63d16caa3fd80c173b",
+      "mcp_source_url": "https://github.com/letehaha/moneymatter/blob/07e80445b45844d894140c313a60a4ebb43df28d/README.md",
+      "mcp_source_ref": "07e80445b45844d894140c313a60a4ebb43df28d",
       "mcp_source_sha": "2437a5c1fef2d3d22c57281bc9fbebae51e979abdf1a94ef9f026dfe3408a4d1",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Open-source, self-hosted budget tracker and personal finance app. Bank sync, multi-currency, investments, and a built-in MCP server for Claude and ChatGPT.",
       "mcp_topics": [
         "Finance"
@@ -4230,11 +4230,11 @@
       "updated_at": "2026-12-14T20:13:50Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/220307212?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -4320,11 +4320,11 @@
       "updated_at": "2026-12-09T02:53:47Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/139615285?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -4362,18 +4362,18 @@
       "updated_at": "2026-12-21T17:55:40Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/250889376?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/BlockRunAI/awesome-finance-mcp/blob/43fcc6012e4bff0251614d1af0e5aa7371bd9ce2/README.md",
       "mcp_source_ref": "43fcc6012e4bff0251614d1af0e5aa7371bd9ce2",
       "mcp_source_sha": "e1ae23bc6841c7deebbd27c86533de0ecb8aabf90aea10a9ca4891a46bdc8f4f",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A curated list of MCP servers for AI finance agents",
       "mcp_topics": [
         "Finance"
@@ -4425,13 +4425,13 @@
         "ta",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/wshobson/mcp-trader/blob/bb30c3c5f61a42ec53d0a7c3a6ff442358f7d600/README.md",
       "mcp_source_ref": "bb30c3c5f61a42ec53d0a7c3a6ff442358f7d600",
       "mcp_source_sha": "227747fb80dc5284dc5413001e01b5b94511e57da871502a5a29e20ee4ebbd3f",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server for stock traders",
       "mcp_topics": [
         "Finance"
@@ -4453,7 +4453,7 @@
       "language": "C#",
       "stars": 260,
       "forks": 37,
-      "open_issues": 43,
+      "open_issues": 31,
       "license_spdx": "AGPL-3.0",
       "topics": [
         "ai",
@@ -4478,22 +4478,22 @@
         "stock-market"
       ],
       "created_at": "2026-03-24T23:46:49Z",
-      "pushed_at": "2026-12-26T19:53:37Z",
+      "pushed_at": "2026-12-26T20:43:36Z",
       "updated_at": "2026-12-24T14:46:51Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/36623265?v=4",
       "category": "derivatives",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "derivatives",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
-      "mcp_source_url": "https://github.com/daniel3303/Equibles/blob/bc4e492e8723b5ff02c9bceb4115b9c176222341/README.md",
-      "mcp_source_ref": "bc4e492e8723b5ff02c9bceb4115b9c176222341",
+      "mcp_source_url": "https://github.com/daniel3303/Equibles/blob/a3ed30097cb18720c4c2779424e517c5e12b912b/README.md",
+      "mcp_source_ref": "a3ed30097cb18720c4c2779424e517c5e12b912b",
       "mcp_source_sha": "bbce744acd04b0a73945909a93e22ead97d0a194ff50af3dacd5d02eaa8a63d4",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 64 MCP tools. Equibles Cloud adds earnings call transcripts, live quotes, options chains with Greeks, guidance and a screener.",
       "mcp_topics": [
         "Finance"
@@ -4526,18 +4526,18 @@
       "updated_at": "2026-12-24T16:00:02Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/971309?v=4",
       "category": "findata",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/Qoyyuum/mcp-metatrader5-server/blob/09003778b9de36390bd226db430107b98e50e2bc/README.md",
       "mcp_source_ref": "09003778b9de36390bd226db430107b98e50e2bc",
       "mcp_source_sha": "14340aea0a0e8412d62c1f82a54976ac6d153c53b3a16d9d718cd11ac6accfe3",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server for interacting with the MetaTrader 5 trading platform. This server provides AI assistants with tools and resources to access market data, perform trading operations, and analyze trading history.",
       "mcp_topics": [
         "Finance"
@@ -4572,18 +4572,18 @@
       "updated_at": "2026-12-24T08:57:02Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/44387110?v=4",
       "category": "findata",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/zwldarren/akshare-one-mcp/blob/c6300f444a46c11a442ee3bd3937fcd3d2d0ba19/README.md",
       "mcp_source_ref": "c6300f444a46c11a442ee3bd3937fcd3d2d0ba19",
       "mcp_source_sha": "f6a99ed6ddc225843d6dea69090b741ef2dacd77008f1f4e3b3b89e0a67ba3f8",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server that provides access to Chinese stock market data using akshare-one",
       "mcp_topics": [
         "Finance"
@@ -4613,19 +4613,19 @@
       "updated_at": "2026-12-26T01:06:21Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/50210747?v=4",
       "category": "findata",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "us-equity",
         "crypto"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/alphavantage/alpha_vantage_mcp/blob/591994be83055310df867b59a04651f0957beb15/README.md",
       "mcp_source_ref": "591994be83055310df867b59a04651f0957beb15",
       "mcp_source_sha": "9190aed3e46440a10bef7880ceff16a79c4c99baa514b6f6d71b18c82b77ca90",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Stock, FX, crypto, economic indicators, and company fundamentals from Alpha Vantage.",
       "mcp_topics": [
         "Finance",
@@ -4662,17 +4662,17 @@
       "updated_at": "2026-12-06T19:30:21Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/4680567?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/narumiruna/yfinance-mcp/blob/c5615eb416d4d77877febb500ba430ca4a742300/README.md",
       "mcp_source_ref": "c5615eb416d4d77877febb500ba430ca4a742300",
       "mcp_source_sha": "3c918a9cd9adfcca258c5554e7b4491bc9c2d8c3a93823a0fff459f18c9209f3",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Yahoo Finance market data for AI research workflows.",
       "mcp_topics": [
         "Finance"
@@ -4715,12 +4715,12 @@
       "updated_at": "2026-12-16T17:50:44Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/40904730?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -4800,17 +4800,17 @@
       "updated_at": "2026-12-26T19:07:47Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1080797?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/calebl/ynab-mcp-server/blob/b3965f84d85ae9935a3a3ac9b51e0b48e4087273/README.md",
       "mcp_source_ref": "b3965f84d85ae9935a3a3ac9b51e0b48e4087273",
       "mcp_source_sha": "7c56f0c4e41a628c8b2a77c741e5d368e82e4d321a4ee626e9fa608dca281174",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Open-source MCP server for YNAB: a balance forecast with its lowest point, recurring charges found in your history and a year in review, worked out in code. Try it on a made-up budget with no YNAB account (--sample). Read-only by default; run it yourself with npx, in a container or on Cloudflare. MIT. Not affiliated with YNAB.",
       "mcp_topics": [
         "Finance"
@@ -4851,12 +4851,12 @@
       "updated_at": "2026-12-23T15:31:40Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/125123579?v=4",
       "category": "crypto",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -4901,18 +4901,18 @@
       "updated_at": "2026-12-25T23:19:52Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/268831612?v=4",
       "category": "portfolio",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "portfolio",
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp/blob/a9bd1dbdefdfa7631ce15fd6e3e8af4e40cc4fd3/README.md",
       "mcp_source_ref": "a9bd1dbdefdfa7631ce15fd6e3e8af4e40cc4fd3",
       "mcp_source_sha": "e678cfe3033962657bdacafaaa9bf2709a739ba496ede549501ee543e2133bae",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Indian stock market MCP server for NSE & BSE — 62 tools (69 with aliases) for about 8,000 stocks: live quotes, financials, technicals, 346-ratio screener, FII/DII flows, option chains & IV, filings, IPOs & portfolio. Remote (OAuth) or npx. Works with Claude, ChatGPT, Cursor, VS Code, Codex & Gemini CLI",
       "mcp_topics": [
         "Finance"
@@ -4963,12 +4963,12 @@
       "updated_at": "2026-12-23T15:08:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/207923805?v=4",
       "category": "crypto",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -5003,18 +5003,18 @@
       "updated_at": "2026-12-12T13:10:48Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/64744852?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server/blob/f46f5255454735560b277c0e627dd4483bbb24c2/README.md",
       "mcp_source_ref": "f46f5255454735560b277c0e627dd4483bbb24c2",
       "mcp_source_sha": "73a26379e0c0f821be445fc5a74e275ffbd2e7971aa58118699e0ce593b44cc3",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) implementation for Financial Modeling Prep, enabling AI assistants to access and analyze financial data, stock information, company fundamentals, and market insights.",
       "mcp_topics": [
         "Finance"
@@ -5061,19 +5061,19 @@
       "updated_at": "2026-12-22T08:06:42Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/156035937?v=4",
       "category": "findata",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "us-equity",
         "crypto"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/OctagonAI/octagon-mcp-server/blob/4b0db52621bd79cd43136a97f9405142d71d3bcd/README.md",
       "mcp_source_ref": "4b0db52621bd79cd43136a97f9405142d71d3bcd",
       "mcp_source_sha": "08995e1e4facae85526c643f7d3682c6088327ab5daee5b3a325426a8634d99b",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "SEC filings, earnings calls, stocks and crypto data, and prediction-market research.",
       "mcp_topics": [
         "Finance",
@@ -5104,11 +5104,11 @@
       "updated_at": "2026-12-14T09:03:21Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/95731615?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -5141,17 +5141,17 @@
       "updated_at": "2026-12-25T14:27:26Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/34417212?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/edrisranjbar/lifeos/blob/2706ad5cd7c6597c9c6d3f565ec96ee2327a87b4/README.md",
       "mcp_source_ref": "2706ad5cd7c6597c9c6d3f565ec96ee2327a87b4",
       "mcp_source_sha": "c4a308dcd92484a3137035c198b757adf21df84e7adcf4eb89b78466460796f3",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Self-hosted life OS: habits, goals, Kanban, finance and focus, with an MCP server for AI.",
       "mcp_topics": [
         "Finance"
@@ -5191,17 +5191,17 @@
       "updated_at": "2026-12-22T23:01:11Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/70908220?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/LuxAlgo/luxalgo-mcp-server/blob/38fd57c6a5dae12da134ddf2d7069b308c945b9f/README.md",
       "mcp_source_ref": "38fd57c6a5dae12da134ddf2d7069b308c945b9f",
       "mcp_source_sha": "f3a338f0a2febc7cbc4d7059d1e90310c6ef90f3eb679ecca0d06e99744492a7",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "The LuxAlgo ecosystem as MCP tools: free and keyless.",
       "mcp_topics": [
         "Finance"
@@ -5270,20 +5270,20 @@
       "language": "TypeScript",
       "stars": 137,
       "forks": 22,
-      "open_issues": 46,
+      "open_issues": 51,
       "license_spdx": "NOASSERTION",
       "topics": [],
       "created_at": "2026-06-01T11:29:59Z",
-      "pushed_at": "2026-12-26T19:55:40Z",
+      "pushed_at": "2026-12-26T21:41:39Z",
       "updated_at": "2026-12-25T11:06:20Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/62242778?v=4",
       "category": "backtest",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "backtest",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -5318,17 +5318,17 @@
       "updated_at": "2026-12-12T12:39:01Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/10986064?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/stefanoamorelli/fred-mcp-server/blob/cb1db30d6080df1ce24e6e6b193a67ea92a39fc2/README.md",
       "mcp_source_ref": "cb1db30d6080df1ce24e6e6b193a67ea92a39fc2",
       "mcp_source_sha": "ae7b581e73cc86628dd22e72cd44d9b365f057f25ec71ef693f637a844676e7f",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Open-source FRED MCP Server (Federal Reserve Economic Data)",
       "mcp_topics": [
         "Finance"
@@ -5393,11 +5393,11 @@
       "updated_at": "2026-12-09T12:18:15Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/68110223?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -5427,12 +5427,12 @@
       "updated_at": "2026-12-22T14:01:47Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/62406670?v=4",
       "category": "derivatives",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "derivatives",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -5463,18 +5463,18 @@
       "updated_at": "2026-12-24T18:43:12Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/28622614?v=4",
       "category": "findata",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/akutishevsky/lunchmoney-mcp/blob/601395352817c59437dcf75079ffd234cabe7501/README.md",
       "mcp_source_ref": "601395352817c59437dcf75079ffd234cabe7501",
       "mcp_source_sha": "c6e9df1bdddfbf4ac37df450c55c004668c882fffb05267ecbfe38966e89aff2",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server implementation for LunchMoney, providing programmatic access to personal finance management through LunchMoney's API.",
       "mcp_topics": [
         "Finance"
@@ -5483,6 +5483,35 @@
       "mcp_auth": "unknown",
       "mcp_status": "community",
       "mcp_trading_warning": false,
+      "skills": []
+    },
+    {
+      "github_id": 1507365747,
+      "owner": "maxdeg0",
+      "name": "opus-5.6",
+      "full_name": "maxdeg0/opus-5.6",
+      "description": "Turn Claude Opus 5.6 into a 24/7 autonomous trader that learns: multi-agent strategy discovery loop, luck-bar promotion gates, Rust engine and a locked risk wall. Paper trading / educational.",
+      "html_url": "https://github.com/maxdeg0/opus-5.6",
+      "homepage": null,
+      "language": "Python",
+      "stars": 116,
+      "forks": 40,
+      "open_issues": 1,
+      "license_spdx": "MIT",
+      "topics": [],
+      "created_at": "2026-12-22T15:49:16Z",
+      "pushed_at": "2026-12-22T16:08:08Z",
+      "updated_at": "2026-12-26T20:23:45Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/323339019?v=4",
+      "category": "risk",
+      "stars_growth_7d": null,
+      "categories": [
+        "risk",
+        "ai-agents"
+      ],
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
+      "has_skill_md": false,
+      "is_mcp": false,
       "skills": []
     },
     {
@@ -5504,17 +5533,17 @@
       "updated_at": "2026-12-12T14:35:32Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22576472?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/tomfunk/fungible/blob/a04ee99773a4e8f57f9c2451260945954535efed/README.md",
       "mcp_source_ref": "a04ee99773a4e8f57f9c2451260945954535efed",
       "mcp_source_sha": "d43b15b7f2b3b01538da7dbb2d6fdc65076d9134cd77f79d7b70dc48ca975e36",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Terminal UI and Desktop GUI for personal finance — Plaid sync, CSV import, AI assistant, and MCP server",
       "mcp_topics": [
         "Finance"
@@ -5523,35 +5552,6 @@
       "mcp_auth": "unknown",
       "mcp_status": "community",
       "mcp_trading_warning": false,
-      "skills": []
-    },
-    {
-      "github_id": 1507365747,
-      "owner": "maxdeg0",
-      "name": "opus-5.6",
-      "full_name": "maxdeg0/opus-5.6",
-      "description": "Turn Claude Opus 5.6 into a 24/7 autonomous trader that learns: multi-agent strategy discovery loop, luck-bar promotion gates, Rust engine and a locked risk wall. Paper trading / educational.",
-      "html_url": "https://github.com/maxdeg0/opus-5.6",
-      "homepage": null,
-      "language": "Python",
-      "stars": 115,
-      "forks": 40,
-      "open_issues": 1,
-      "license_spdx": "MIT",
-      "topics": [],
-      "created_at": "2026-12-22T15:49:16Z",
-      "pushed_at": "2026-12-22T16:08:08Z",
-      "updated_at": "2026-12-25T21:46:37Z",
-      "avatar_url": "https://avatars.githubusercontent.com/u/323339019?v=4",
-      "category": "risk",
-      "stars_growth_7d": null,
-      "categories": [
-        "risk",
-        "ai-agents"
-      ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
-      "has_skill_md": false,
-      "is_mcp": false,
       "skills": []
     },
     {
@@ -5591,18 +5591,18 @@
       "updated_at": "2026-12-26T17:48:35Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/154900233?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 19,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/msmahdinejad/iran-bourse-mcp/blob/c1c68ec7a79c556f5d59225c3364f1eccf1a6baf/README.md",
       "mcp_source_ref": "c1c68ec7a79c556f5d59225c3364f1eccf1a6baf",
       "mcp_source_sha": "c3aea08f707cf4f13205e48a1adc1fce776fd85cdbadf39f1b5009a7b0c63486",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server giving AI agents complete Tehran Stock Exchange (TSETMC) and Codal data: quotes, order book, tick trades, real/legal flow, shareholders, filings. بورس تهران برای ایجنت‌های هوش مصنوعی",
       "mcp_topics": [
         "Finance"
@@ -5648,18 +5648,18 @@
       "updated_at": "2026-12-09T04:08:39Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/3541162?v=4",
       "category": "sentiment",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "sentiment",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/zhensherlock/sp500-mcp-server/blob/cf801fc97143f133e36ba3f527a7599062cc74d4/README.md",
       "mcp_source_ref": "cf801fc97143f133e36ba3f527a7599062cc74d4",
       "mcp_source_sha": "6650e20de0581e7a35147d9c7985b42f4abdf08259b9f0ac251dba863080e4cb",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "An MCP server and Next.js web app for querying S&P 500 company data from Supabase, with tools for company info, news, officers, and SEC filings, plus embedded MCP App UI resources, Elicitation, and Sampling support.",
       "mcp_topics": [
         "Finance"
@@ -5704,12 +5704,12 @@
       "updated_at": "2026-11-15T13:29:53Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/287656515?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -5754,7 +5754,7 @@
         "crypto",
         "derivatives"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -5778,18 +5778,18 @@
       "updated_at": "2026-11-30T07:30:31Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/6857382?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/mrgoonie/vnstock-agent/blob/e7eaf08c5bea6f99556c5b66952b9700faf7cbbf/README.md",
       "mcp_source_ref": "e7eaf08c5bea6f99556c5b66952b9700faf7cbbf",
       "mcp_source_sha": "67c5d9e78c7014043ee57b3b9ffc5b7388a9c02e9cc7b7830804f606814d06d1",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server and CLI for Vietnamese stock market data (vnstock)",
       "mcp_topics": [
         "Finance"
@@ -5840,18 +5840,18 @@
       "updated_at": "2026-12-23T15:40:31Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/297436217?v=4",
       "category": "crypto",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "backtest"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/G-OTW/OpenTraderWorld/blob/c98ecbeb0fb4f63a1b74a5bd1027c48b7b80005b/README.md",
       "mcp_source_ref": "c98ecbeb0fb4f63a1b74a5bd1027c48b7b80005b",
       "mcp_source_sha": "6ed602482b0d9e5240a000a7379b8b4bd90c26dbc91f5a073691e9459945de2a",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": " Free self-hosted all-in-one trading workspace: data, charts, journal, backtests, portfolio, trading bots. 20+ modules with a built-in MCP server and AI agent.",
       "mcp_topics": [
         "Finance"
@@ -5889,18 +5889,18 @@
       "updated_at": "2026-12-26T14:50:35Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/67217001?v=4",
       "category": "findata",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/LLMQuant/data-mcp/blob/3ecdeafcd613b2d6634cdd8f3bba932a0cb468a4/README.md",
       "mcp_source_ref": "3ecdeafcd613b2d6634cdd8f3bba932a0cb468a4",
       "mcp_source_sha": "fac3b7285b0e1092468ab3152c44e1dc4e1e08880c57b5f8c1ca5a884da4c772",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "The knowledge harness for AI‑native finance — MCP server for LLMQuant Data.",
       "mcp_topics": [
         "Finance"
@@ -5937,17 +5937,17 @@
       "updated_at": "2026-12-08T19:42:01Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/11488721?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/ignaciohermosillacornejo/copilot-money-mcp/blob/55fd13bef22d25f6fda2592108928b8685cba087/README.md",
       "mcp_source_ref": "55fd13bef22d25f6fda2592108928b8685cba087",
       "mcp_source_sha": "c0302a41a660f221ad8c819137f6a366bac3e1560d26e74ca9c2013fd638f3dc",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server for Copilot Money App - AI powered personal finance queries using local data",
       "mcp_topics": [
         "Finance"
@@ -5982,17 +5982,17 @@
       "updated_at": "2026-12-23T14:16:49Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/3912814?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/QuantConnect/mcp-server/blob/ddb05ab0b0c2e4d1f4f680e96e8cce28a7ab9abc/README.md",
       "mcp_source_ref": "ddb05ab0b0c2e4d1f4f680e96e8cce28a7ab9abc",
       "mcp_source_sha": "b2e4faa1c507f551e2c1393c6d513842f5dca8f1d59d98c9fb031cd4ef164b8e",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Official QuantConnect MCP Server to use AI with QuantConnect",
       "mcp_topics": [
         "Finance"
@@ -6027,18 +6027,18 @@
       "updated_at": "2026-12-18T11:13:43Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/59389925?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/twelvedata/mcp/blob/debf61a496cd132d8f5745fb21878010b1cb2700/README.md",
       "mcp_source_ref": "debf61a496cd132d8f5745fb21878010b1cb2700",
       "mcp_source_sha": "a82977629b857d585d2341038dd319ff1da258a8892990a1e0b0fb2a78bbb3f1",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Twelve Data MCP (Model Context Protocol) Server provides seamless, real-time access to financial market data via WebSocket, enabling reliable streaming of price quotes, market metrics, and events directly into your applications.",
       "mcp_topics": [
         "Finance"
@@ -6083,12 +6083,12 @@
       "updated_at": "2026-12-19T02:21:51Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/73725172?v=4",
       "category": "backtest",
-      "stars_growth_7d": -7,
+      "stars_growth_7d": null,
       "categories": [
         "backtest",
         "risk"
       ],
-      "last_synced_at": "2026-12-26T18:04:26.999Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6133,12 +6133,12 @@
       "updated_at": "2026-12-15T20:15:22Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22895867?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6174,12 +6174,12 @@
       "updated_at": "2026-12-20T21:42:59Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/226357056?v=4",
       "category": "portfolio",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "portfolio",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6224,12 +6224,12 @@
       "updated_at": "2026-12-24T05:59:26Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/296214705?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "risk"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6258,11 +6258,11 @@
       "updated_at": "2026-12-16T04:28:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/55140230?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6305,12 +6305,12 @@
       "updated_at": "2026-12-01T20:35:29Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/126089681?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6346,12 +6346,12 @@
       "updated_at": "2026-12-25T10:22:35Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/26167965?v=4",
       "category": "backtest",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "backtest",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6389,13 +6389,13 @@
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/netanelavr/trading-mcp/blob/253accf025bf7a031f42f1e9c19c2c02839762e2/README.md",
       "mcp_source_ref": "253accf025bf7a031f42f1e9c19c2c02839762e2",
       "mcp_source_sha": "747431ca2c1b7f75b5f4ea6352daf20572129809176c42c501227d1f175cdaeb",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "The MCP server that will help you trade smarter (or at least try)",
       "mcp_topics": [
         "Finance"
@@ -6427,17 +6427,17 @@
       "updated_at": "2026-11-07T12:37:08Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/42714082?v=4",
       "category": "us-equity",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/dragon1086/kospi-kosdaq-stock-server/blob/0e6446f7e3d61e152f165f28daca4d79193bd8dc/README.md",
       "mcp_source_ref": "0e6446f7e3d61e152f165f28daca4d79193bd8dc",
       "mcp_source_sha": "5c31658015d35d9b7ce6e7b4e4e21f655a5f6e161b557aba6de8df57124b9ad1",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "An MCP server that provides KOSPI/KOSDAQ stock data using FastMCP",
       "mcp_topics": [
         "Finance"
@@ -6467,18 +6467,18 @@
       "updated_at": "2026-10-04T18:42:07Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1269712?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/calvernaz/alphavantage/blob/d54ce6d087363fe8b9b5612472829c55b638e1ff/README.md",
       "mcp_source_ref": "d54ce6d087363fe8b9b5612472829c55b638e1ff",
       "mcp_source_sha": "e11250ae636ad4a16cd70c80ab43c9eeb602459d48ad36332dc83eed27bf492f",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A MCP server for the stock market data API, Alphavantage API.",
       "mcp_topics": [
         "Finance"
@@ -6529,12 +6529,12 @@
       "updated_at": "2026-11-29T18:21:35Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/124540248?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6568,18 +6568,18 @@
       "updated_at": "2026-12-08T14:38:53Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/16741094?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/surajrimal07/NepseAPI-Unofficial/blob/c42b8aa2406c26f13c971b186726fc61abc8fa35/README.md",
       "mcp_source_ref": "c42b8aa2406c26f13c971b186726fc61abc8fa35",
       "mcp_source_sha": "96fd852af4adcd1580f71aa76f676e546eb727f9e3b250dd94c234f089d4c596",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Unlock Nepal Stock Exchange (NEPSE) data with this powerful unofficial API. Features REST, WebSocket, and a first-of-its-kind Model Context Protocol (MCP) server, enabling AI models like Claude to perform live market analysis with over 20 specialized tools. Strictly for educational and non-commercial use.",
       "mcp_topics": [
         "Finance"
@@ -6621,17 +6621,17 @@
       "updated_at": "2026-12-17T16:50:12Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/10986064?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/stefanoamorelli/nasdaq-data-link-mcp/blob/ba0f129f2ef242b7267b5d1916f373cfdd08f32c/README.md",
       "mcp_source_ref": "ba0f129f2ef242b7267b5d1916f373cfdd08f32c",
       "mcp_source_sha": "4d230a0e0562c2734248a68877df26023dd5c549310b4fd3cf779986ed4abf50",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Nasdaq Data Link MCP (Model Context Protocol) Server",
       "mcp_topics": [
         "Finance"
@@ -6672,17 +6672,17 @@
       "updated_at": "2026-12-12T04:16:41Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/203479621?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/aitrados/finance-trading-ai-agents-mcp/blob/e2598e419608efa04c5f85049194e7ccd9c9d47c/README.md",
       "mcp_source_ref": "e2598e419608efa04c5f85049194e7ccd9c9d47c",
       "mcp_source_sha": "55ec4626cbe0fe312c820a0bda505b43d2205917b4189ac6d3c72f48ea64ed0f",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A comprehensive, free MCP server designed specifically for financial analysis and quantitative trading. This specialized platform offers one-click local deployment with a sophisticated department-based architecture that mirrors real financial company operations.",
       "mcp_topics": [
         "Finance"
@@ -6733,17 +6733,17 @@
       "updated_at": "2026-12-24T13:52:07Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/148569750?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/norman-finance/norman-mcp-server/blob/9d657a9a2521abfe98376f61e1462330d50c115a/README.md",
       "mcp_source_ref": "9d657a9a2521abfe98376f61e1462330d50c115a",
       "mcp_source_sha": "20a4087646fa6c1110f0a721cd278aeecc45bf602a098c9555f47f96e4864912",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF, JPK), Austria, Czechia and the Netherlands. Invoices and books in Switzerland.",
       "mcp_topics": [
         "Finance"
@@ -6793,7 +6793,7 @@
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6836,11 +6836,11 @@
       "updated_at": "2026-12-22T14:25:33Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/240320824?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6873,11 +6873,11 @@
       "updated_at": "2026-10-13T16:04:28Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22077167?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6891,7 +6891,7 @@
       "html_url": "https://github.com/voyager67/JaneStreet-Agentic-Skills",
       "homepage": "",
       "language": "Python",
-      "stars": 63,
+      "stars": 64,
       "forks": 8,
       "open_issues": 1,
       "license_spdx": "Apache-2.0",
@@ -6913,7 +6913,7 @@
       ],
       "created_at": "2026-11-11T10:40:32Z",
       "pushed_at": "2026-12-25T02:29:20Z",
-      "updated_at": "2026-12-25T12:43:36Z",
+      "updated_at": "2026-12-26T21:38:02Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/285750481?v=4",
       "category": "ai-agents",
       "stars_growth_7d": null,
@@ -6921,7 +6921,7 @@
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -6945,17 +6945,17 @@
       "updated_at": "2026-11-06T03:02:22Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/45615063?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/bnb-chain/bnbchain-mcp/blob/3bd45604ee729857b0f6f114ed08357d8dd8d10e/README.md",
       "mcp_source_ref": "3bd45604ee729857b0f6f114ed08357d8dd8d10e",
       "mcp_source_sha": "8f4f683726037bc8779de993fbb26f54e9faf3c1070d5fabae835b6d133d6a19",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "BNB Chain and EVM network research, token and contract queries, and wallet transactions.",
       "mcp_topics": [
         "Crypto"
@@ -6990,11 +6990,11 @@
       "updated_at": "2026-12-12T08:07:13Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/7876435?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7030,18 +7030,18 @@
       "updated_at": "2026-12-23T10:11:36Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/33543530?v=4",
       "category": "findata",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/EodHistoricalData/eodhd-claude-skills/blob/5e32a1142903425c3bc386e1911e56029e839f2f/README.md",
       "mcp_source_ref": "5e32a1142903425c3bc386e1911e56029e839f2f",
       "mcp_source_sha": "b40d5de0a196393bfe7d5970645af42cec2a8045097b25c6d5d6cf517025e256",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Claude Code plugin for EODHD financial data — 150k+ tickers, 70+ exchanges, OAuth MCP server with 80 tools, 7 workflow skills, financial-analyst agent, 5 slash commands. MIT.",
       "mcp_topics": [
         "Finance"
@@ -7086,12 +7086,12 @@
       "updated_at": "2026-12-24T03:37:13Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/127881609?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "portfolio"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7115,15 +7115,15 @@
         "trading-strategy-simulation"
       ],
       "created_at": "2026-10-23T19:34:02Z",
-      "pushed_at": "2026-12-26T17:56:26Z",
+      "pushed_at": "2026-12-26T21:36:27Z",
       "updated_at": "2026-11-12T10:00:19Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/196874105?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7167,12 +7167,12 @@
       "updated_at": "2026-12-24T22:10:44Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/316953172?v=4",
       "category": "crypto",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7203,17 +7203,17 @@
       "updated_at": "2026-12-16T20:33:56Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/444769?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/dweekly/quicken-mac-mcp/blob/0d15c7b6d97b8b679b3dee45ee96cd2d7eeb0205/README.md",
       "mcp_source_ref": "0d15c7b6d97b8b679b3dee45ee96cd2d7eeb0205",
       "mcp_source_sha": "dc301d538425bbd4c252e4c96a438955468167782229221478ccd03ec05f25b1",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server providing read-only access to Quicken For Mac financial data via Claude",
       "mcp_topics": [
         "Finance"
@@ -7243,18 +7243,18 @@
       "updated_at": "2026-12-20T15:16:27Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/141270738?v=4",
       "category": "sentiment",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "sentiment",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/AgentX-ai/yahoo-finance-server/blob/8f2c090544d2ae0fe25e76ab63964f7baace2aae/README.md",
       "mcp_source_ref": "8f2c090544d2ae0fe25e76ab63964f7baace2aae",
       "mcp_source_sha": "32b8cd34a2adfe723d6bcea3d51540464bff601237127bc011cf2119d38a7e83",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server that lets your AI interact with Yahoo Finance to get comprehensive stock market data, news, financials, and more",
       "mcp_topics": [
         "Finance"
@@ -7305,12 +7305,12 @@
       "updated_at": "2026-12-22T16:04:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/261994261?v=4",
       "category": "backtest",
-      "stars_growth_7d": -1,
+      "stars_growth_7d": null,
       "categories": [
         "backtest",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7344,11 +7344,11 @@
       "updated_at": "2026-12-01T07:15:10Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/361697714?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7387,18 +7387,18 @@
       "updated_at": "2026-12-14T02:58:59Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/114688102?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/AnalyticAce/binance-mcp-server/blob/a18b8b811a7615dd10b19ab2af365b2ae8268ee7/README.md",
       "mcp_source_ref": "a18b8b811a7615dd10b19ab2af365b2ae8268ee7",
       "mcp_source_sha": "f5dcfba2183b9817863d032b3d87d15cd3ba324c164d817f7171b31ed64fe385",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Unofficial tools and server implementation for Binance's Model Context Protocol (MCP). Designed to support developers building crypto trading  AI Agents.",
       "mcp_topics": [
         "Finance"
@@ -7431,19 +7431,19 @@
       "updated_at": "2026-11-29T19:42:34Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/7383152?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "us-equity",
         "crypto"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/cdtait/fmp-mcp-server/blob/aa4500ad54d68a7eb83527915d4e95fe01a5a72e/README.md",
       "mcp_source_ref": "aa4500ad54d68a7eb83527915d4e95fe01a5a72e",
       "mcp_source_sha": "f154bd5111585700111c041574b06adfc849f3bdd8ffbedc2e6d02a9cc1d7c1e",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Company profiles, financial statements, equity quotes, crypto, forex, and ETF research.",
       "mcp_topics": [
         "Finance",
@@ -7486,12 +7486,12 @@
       "updated_at": "2026-12-23T13:19:02Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/31501333?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7529,12 +7529,12 @@
       "updated_at": "2026-12-25T02:50:02Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/256431776?v=4",
       "category": "backtest",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "backtest",
         "ta"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -7558,18 +7558,18 @@
       "updated_at": "2026-12-23T17:00:39Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/44487200?v=4",
       "category": "findata",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/bybit-exchange/trading-mcp/blob/2de89080069f47da815c5392346b08b6e96cc0a5/README.md",
       "mcp_source_ref": "2de89080069f47da815c5392346b08b6e96cc0a5",
       "mcp_source_sha": "18be8b70e3d1506e0edaba213d59667eb9a245726c7302b75e85bf028298e147",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server for Bybit's V5 API — 382 tools spanning market data, trading, positions, assets, earn and WebSocket streams.",
       "mcp_topics": [
         "Finance"
@@ -7614,18 +7614,18 @@
       "updated_at": "2026-12-13T10:27:39Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/261577747?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T18:04:26.999Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/signal8ai/signal8-mcp/blob/c71afe990f6eb3a1b37a93433f7fac1b803553e9/README.md",
       "mcp_source_ref": "c71afe990f6eb3a1b37a93433f7fac1b803553e9",
       "mcp_source_sha": "a980334571e122acdcbe10681b3af4701cbf0841be5069b33bdca650fadd7341",
-      "mcp_verified_at": "2026-12-26T18:04:26.999Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Signal8 MCP Server - SEC filing intelligence for AI agents",
       "mcp_topics": [
         "Finance"
@@ -7673,18 +7673,18 @@
       "updated_at": "2026-12-10T22:59:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22895867?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/nirholas/universal-crypto-mcp/blob/818ae793c7fcbdb1a14a3bdbb25a219fa5cd4b9f/README.md",
       "mcp_source_ref": "818ae793c7fcbdb1a14a3bdbb25a219fa5cd4b9f",
       "mcp_source_sha": "c6d8c5c7856c6819bbdc68747c1feff39e16af2f51f2b80b817fd3aa09aab034",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server with 720 tools for EVM blockchains: swaps, bridges, lending, staking, security checks, market data and x402 payments, for Claude, ChatGPT and Cursor. Install with npx -y @nirholas/universal-crypto-mcp.",
       "mcp_topics": [
         "Finance"
@@ -7729,18 +7729,18 @@
       "updated_at": "2026-11-19T06:53:16Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/46632240?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/truss44/mcp-crypto-price/blob/2c4b3112f372886f0d27142ca47c6fe908456c0d/README.md",
       "mcp_source_ref": "2c4b3112f372886f0d27142ca47c6fe908456c0d",
       "mcp_source_sha": "3cbfe6b5bec00d49a80298a33dd101f55132fec538eb41770b0b55c1d79378b2",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server that provides real-time cryptocurrency analysis via CoinCap's API. Enables Claude and other MCP clients to fetch crypto prices, analyze market trends, and track historical data.",
       "mcp_topics": [
         "Finance"
@@ -7762,7 +7762,7 @@
       "language": "Python",
       "stars": 42,
       "forks": 29,
-      "open_issues": 69,
+      "open_issues": 68,
       "license_spdx": "MIT",
       "topics": [
         "ai-agents",
@@ -7782,22 +7782,22 @@
         "trading-bot"
       ],
       "created_at": "2025-12-25T00:38:26Z",
-      "pushed_at": "2026-12-25T09:19:57Z",
+      "pushed_at": "2026-12-26T20:18:24Z",
       "updated_at": "2026-12-25T09:29:46Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/135675706?v=4",
       "category": "crypto",
-      "stars_growth_7d": 4,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
-      "mcp_source_url": "https://github.com/cryptuon/polybot/blob/8604471fe80f86c915e75e597778a25e1d97ad1b/README.md",
-      "mcp_source_ref": "8604471fe80f86c915e75e597778a25e1d97ad1b",
+      "mcp_source_url": "https://github.com/cryptuon/polybot/blob/91a97a35be1778e094634be68a514ed86584d681/README.md",
+      "mcp_source_ref": "91a97a35be1778e094634be68a514ed86584d681",
       "mcp_source_sha": "98d3bcaae0bfae84eef382c97dec7ba8d8860a213c848e1e213209130b3ded14",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Python framework for AI-agent trading on prediction markets: Polymarket data, paper trading, guarded MCP server.",
       "mcp_topics": [
         "Finance"
@@ -7845,18 +7845,18 @@
       "updated_at": "2026-12-22T07:52:23Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22895867?v=4",
       "category": "crypto",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/nirholas/Binance-MCP/blob/c9350d3e8aa52b46e4c50c39203e1cd500046cd0/README.md",
       "mcp_source_ref": "c9350d3e8aa52b46e4c50c39203e1cd500046cd0",
       "mcp_source_sha": "e53f00efd35537cb109d3d849f7fc7d9b86853f4701bea2335e7b82d2a651ca1",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server for the Binance exchange API with spot market data, orders, earn, staking, wallet and more.",
       "mcp_topics": [
         "Finance"
@@ -7951,18 +7951,18 @@
       "updated_at": "2026-12-16T06:39:38Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/16630514?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/JamesANZ/prediction-market-mcp/blob/e25160be15d91808ccf7ac443c9f0e67c57da7fc/README.md",
       "mcp_source_ref": "e25160be15d91808ccf7ac443c9f0e67c57da7fc",
       "mcp_source_sha": "27c4b125ae09b98acfee05af4def38bab11993a15abb98196c4a58bb7249f711",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A simple MCP server that grabs prediction market data from polymarket, PredictIt, & Kalshi. ",
       "mcp_topics": [
         "Finance"
@@ -7992,12 +7992,12 @@
       "updated_at": "2026-12-23T15:38:19Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/88165212?v=4",
       "category": "crypto",
-      "stars_growth_7d": 2,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": true,
       "is_mcp": false,
       "skills": [
@@ -8013,7 +8013,7 @@
           "source_url": "https://github.com/hummingbot/skills/blob/01f776e7e2534e1862d163296d7f4fd4988a377b/skills/trading-agent-builder/SKILL.md",
           "source_ref": "01f776e7e2534e1862d163296d7f4fd4988a377b",
           "source_sha": "aa35ef88aa0ba561fb3642b12dc6ac9a8a8b44bf5a64bbbc6b0bd480c2261af5",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "find-arbitrage-opps",
@@ -8027,7 +8027,7 @@
           "source_url": "https://github.com/hummingbot/skills/blob/01f776e7e2534e1862d163296d7f4fd4988a377b/skills/find-arbitrage-opps/SKILL.md",
           "source_ref": "01f776e7e2534e1862d163296d7f4fd4988a377b",
           "source_sha": "68ad03938b5432cc2b54ecc04c9507727aa8dbc9751930d36712fa0ef6f592a1",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         }
       ]
     },
@@ -8063,11 +8063,11 @@
       "updated_at": "2026-12-10T20:43:25Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/263499606?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -8104,18 +8104,18 @@
       "updated_at": "2026-12-18T13:04:03Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/2323415?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/AnteWall/avanza-mcp/blob/2c9aadb806c36723aeb51f0614fb9b54efcbf904/README.md",
       "mcp_source_ref": "2c9aadb806c36723aeb51f0614fb9b54efcbf904",
       "mcp_source_sha": "1b7e608a44539e3ea622fdf64bd561ce6dd91865e1f377c9a70c193768643936",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server providing access to Avanza's API. Get real-time Swedish stock quotes, fund information, charts, and comprehensive market data.",
       "mcp_topics": [
         "Finance"
@@ -8145,18 +8145,18 @@
       "updated_at": "2026-11-12T14:19:38Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/133377521?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/ethancod1ng/binance-mcp-server/blob/41800fcc314d30d01e4e8b7616e77e3a222ebea6/README.md",
       "mcp_source_ref": "41800fcc314d30d01e4e8b7616e77e3a222ebea6",
       "mcp_source_sha": "f629c32fa2d8cd9b362b1bb6f35a236c449c0f26ff0a94a4b5b1b4af2f8639a1",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server for integrating AI assistants with Binance cryptocurrency exchange APIs, enabling automated trading, market data access, and account management.",
       "mcp_topics": [
         "Finance"
@@ -8207,18 +8207,18 @@
       "updated_at": "2026-12-10T09:05:30Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22895867?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "portfolio"
       ],
-      "last_synced_at": "2026-12-26T18:04:26.999Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/nirholas/crypto-data-aggregator/blob/7cc10ee6d9b4e4488dd874ad95a431baff100d04/README.md",
       "mcp_source_ref": "7cc10ee6d9b4e4488dd874ad95a431baff100d04",
       "mcp_source_sha": "b983fff6382252e1079543869f495df4208e25e90bc2ae2451aacdaf29f64a5b",
-      "mcp_verified_at": "2026-12-26T18:04:26.999Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Crypto market data aggregator with news, DeFi analytics, portfolios, price alerts and sentiment, plus an MCP server.",
       "mcp_topics": [
         "Finance"
@@ -8268,18 +8268,18 @@
       "updated_at": "2026-12-19T10:31:10Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22895867?v=4",
       "category": "crypto",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/nirholas/crypto-market-data/blob/134ba90e749b52c0072d73f60c89f63dcd8901c6/README.md",
       "mcp_source_ref": "134ba90e749b52c0072d73f60c89f63dcd8901c6",
       "mcp_source_sha": "5cc50209f6b858dafbae551b91648c1e91e4a256b84b2b7cc92fdbe44db943b6",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Live cryptocurrency and DeFi market data dashboard (CoinGecko and DeFiLlama prices, TVL, yields) with a companion MCP server for Claude, Cursor and other AI assistants. React, Vite, TypeScript.",
       "mcp_topics": [
         "Finance"
@@ -8325,18 +8325,18 @@
       "updated_at": "2026-12-15T08:34:01Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/38780303?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T18:04:26.999Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/coinpaprika/coinpaprika-mcp/blob/8516f1737385814b6cfd6b03393f67b87e2064aa/README.md",
       "mcp_source_ref": "8516f1737385814b6cfd6b03393f67b87e2064aa",
       "mcp_source_sha": "74afd30becb419ed09dd444c158fb5693396a8885eb3453e3953f62a9d842af6",
-      "mcp_verified_at": "2026-12-26T18:04:26.999Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server for CoinPaprika market data: prices, tickers, exchanges and OHLCV for 12,000+ coins. Hosted at mcp.coinpaprika.com, no API key to start.",
       "mcp_topics": [
         "Finance"
@@ -8366,18 +8366,18 @@
       "updated_at": "2026-12-09T08:50:03Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1132382?v=4",
       "category": "ta",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ta",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/bidouilles/mcp-tradingview-server/blob/fd405ae7999f174bbd548d6313f1963d8ad2785c/README.md",
       "mcp_source_ref": "fd405ae7999f174bbd548d6313f1963d8ad2785c",
       "mcp_source_sha": "b5290a018c9397e53694fe7c4b4dc03553c6590a0282f5c29ee5e1235df66e1e",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "A Model Context Protocol (MCP) server that provides programmatic access to TradingView's technical indicators and market data for automated trading analysis and strategy development.",
       "mcp_topics": [
         "Finance"
@@ -8422,11 +8422,11 @@
       "updated_at": "2026-12-20T14:07:30Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/121390459?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -8465,18 +8465,18 @@
       "updated_at": "2026-12-10T08:46:44Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/22895867?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/nirholas/Binance-US-MCP/blob/cb588a3473c1cc15c148f7e6d33239e6053c2340/README.md",
       "mcp_source_ref": "cb588a3473c1cc15c148f7e6d33239e6053c2340",
       "mcp_source_sha": "95a5265f76ff5ffa2825fa052cc7eb0b32470647b95a4ead7d8a8b6f31292bc0",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "Binance.US MCP server for AI agents: 93 tools for market data, spot and OCO trading, wallets, staking, OTC and sub-accounts, plus Custodial Solution and Credit Line APIs. TypeScript, stdio.",
       "mcp_topics": [
         "Finance"
@@ -8506,12 +8506,12 @@
       "updated_at": "2026-12-16T16:42:08Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/41934032?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": true,
       "is_mcp": false,
       "skills": [
@@ -8526,7 +8526,7 @@
           "source_url": "https://github.com/crypto-com/crypto-agent-trading/blob/92e80c5527312d0acdf769f16511ba3c6db1f2fe/crypto-com-app/SKILL.md",
           "source_ref": "92e80c5527312d0acdf769f16511ba3c6db1f2fe",
           "source_sha": "5af9419c9056f7fdde18b84631a2c2483419ccb7691f0ebb73dde88bd7d953bc",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         },
         {
           "name": "crypto-com-exchange",
@@ -8539,7 +8539,7 @@
           "source_url": "https://github.com/crypto-com/crypto-agent-trading/blob/92e80c5527312d0acdf769f16511ba3c6db1f2fe/crypto-com-exchange/SKILL.md",
           "source_ref": "92e80c5527312d0acdf769f16511ba3c6db1f2fe",
           "source_sha": "2d2f7bf51829dea3af68bdab5bf740749dc234860fd677c0b8acbd84047b41ca",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         }
       ]
     },
@@ -8573,12 +8573,12 @@
       "updated_at": "2026-12-15T19:17:56Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/252751252?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents",
         "us-equity"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": false,
       "skills": []
@@ -8619,18 +8619,18 @@
       "updated_at": "2026-12-15T00:21:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/6783135?v=4",
       "category": "portfolio",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "portfolio",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/mhajder/ghostfolio-mcp/blob/05a93edd0fa07f6a42ff943ee7d6fdbd7e7b2958/README.md",
       "mcp_source_ref": "05a93edd0fa07f6a42ff943ee7d6fdbd7e7b2958",
       "mcp_source_sha": "e794b09cae1cdcb496818c3f36fce835b143966c67110ad45854972dc0fff9dc",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server for Ghostfolio (open-source wealth management): portfolio performance, holdings, dividends and investments, accounts and balances, activities, benchmarks, watchlist, market data, symbol lookup, exchange rates and transaction import/export. Read-only mode and OIDC/OAuth auth.",
       "mcp_topics": [
         "Finance"
@@ -8660,18 +8660,18 @@
       "updated_at": "2026-12-24T10:34:52Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/1219124?v=4",
       "category": "findata",
-      "stars_growth_7d": 1,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/visusnet/trade-republic-mcp-server/blob/99ed668d910620e61bb4b310fee5d2fbe54c0fdd/README.md",
       "mcp_source_ref": "99ed668d910620e61bb4b310fee5d2fbe54c0fdd",
       "mcp_source_sha": "0d387903291c9161f53f09b3d9f50c7d3a7eb782ed47ab9858fbd5e62aecca26",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server for Trade Republic – enables AI assistants to trade assets, check balances, and access market data",
       "mcp_topics": [
         "Finance"
@@ -8706,18 +8706,18 @@
       "updated_at": "2026-11-14T02:30:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/194228215?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/BrainDAO/mcp-polymarket/blob/5360bef548afded0770e27b296ef467e78894f2f/README.md",
       "mcp_source_ref": "5360bef548afded0770e27b296ef467e78894f2f",
       "mcp_source_sha": "1e1fe65e29492e5ae12f3988f2cf34606d2eae368aeb9e29b8ca203dd292ad8d",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "MCP server for Polymarket market data and trading tools.",
       "mcp_topics": [
         "Finance"
@@ -8747,17 +8747,17 @@
       "updated_at": "2026-12-26T15:17:10Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/6614006?v=4",
       "category": "ai-agents",
-      "stars_growth_7d": 3,
+      "stars_growth_7d": null,
       "categories": [
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/manitgupta/NSE-MCP/blob/8fe76bc51fc2beb5013eb252592b285be8e1b5c0/README.md",
       "mcp_source_ref": "8fe76bc51fc2beb5013eb252592b285be8e1b5c0",
       "mcp_source_sha": "83a4ae499fbbee281c4e6d4cd45a1940a3ac3589debf2ad97e0b7bdc2f05fd1b",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "An MCP server to pull structured data for Indian Stock Market",
       "mcp_topics": [
         "Finance"
@@ -8808,18 +8808,18 @@
       "updated_at": "2026-10-23T06:30:16Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/191756511?v=4",
       "category": "findata",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "findata",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/finmap-org/mcp-server/blob/59d980d55fa531d8b13f1076b4981f51bc2d0179/README.md",
       "mcp_source_ref": "59d980d55fa531d8b13f1076b4981f51bc2d0179",
       "mcp_source_sha": "2ceb7082a27720daf3878d65b59c6669411ec5d49d0eb4959dfff1d26eb45f62",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "The finmap.org MCP server provides comprehensive historical data from the US, UK, Russian and Turkish stock exchanges. Access sectors, tickers, company profiles, market cap, volume, value, and trade counts, as well as treemap and histogram visualizations",
       "mcp_topics": [
         "Finance"
@@ -8849,12 +8849,12 @@
       "updated_at": "2026-03-31T10:12:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/154698083?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "ai-agents"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": true,
       "is_mcp": false,
       "skills": [
@@ -8869,7 +8869,7 @@
           "source_url": "https://github.com/JStrait515/crypto-agent-skill/blob/4b487436901fd0c1c26a1d3cc7e75ce51ed431fb/crypto-market/SKILL.md",
           "source_ref": "4b487436901fd0c1c26a1d3cc7e75ce51ed431fb",
           "source_sha": "4d4379688ac59077adb15212dc3b53bbaf4608b0951d1bc46a09e33dc9b8ed05",
-          "verified_at": "2026-12-26T20:04:30.400Z"
+          "verified_at": "2026-12-26T22:05:21.308Z"
         }
       ]
     },
@@ -8906,18 +8906,18 @@
       "updated_at": "2026-10-17T23:13:05Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/10339515?v=4",
       "category": "crypto",
-      "stars_growth_7d": 0,
+      "stars_growth_7d": null,
       "categories": [
         "crypto",
         "findata"
       ],
-      "last_synced_at": "2026-12-26T20:04:30.400Z",
+      "last_synced_at": "2026-12-26T22:05:21.308Z",
       "has_skill_md": false,
       "is_mcp": true,
       "mcp_source_url": "https://github.com/cyanheads/coingecko-mcp-server/blob/baa9ab69adfb8b4dee7bd1792f29a976ab888954/README.md",
       "mcp_source_ref": "baa9ab69adfb8b4dee7bd1792f29a976ab888954",
       "mcp_source_sha": "3fbcf6d72668dabe39693d9a1f030fe3d5294788a5594f07a35a9e1f0c9a868b",
-      "mcp_verified_at": "2026-12-26T20:04:30.400Z",
+      "mcp_verified_at": "2026-12-26T22:05:21.308Z",
       "mcp_description": "CoinGecko prices, rankings, historical charts, token profiles, and crypto market research.",
       "mcp_topics": [
         "Crypto"
@@ -8929,6 +8929,6 @@
       "skills": []
     }
   ],
-  "cached_at": "2026-12-26T20:04:30.400Z",
+  "cached_at": "2026-12-26T22:05:21.308Z",
   "count": 195
 }
