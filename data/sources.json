@@ -2234,5 +2234,11 @@
       "auth": "unknown",
       "publisher_status": "community"
     }
+  },
+  {
+    "full_name": "HKUDS/AI-Trader",
+    "categories": [
+      "ai-agents"
+    ]
   }
 ]
