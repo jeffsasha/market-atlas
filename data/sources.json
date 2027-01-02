@@ -2240,5 +2240,21 @@
     "categories": [
       "ai-agents"
     ]
+  },
+  {
+    "full_name": "equibles/Equibles",
+    "categories": [
+      "derivatives",
+      "findata"
+    ],
+    "mcp": {
+      "path": "README.md",
+      "topics": [
+        "Finance"
+      ],
+      "transport": "unknown",
+      "auth": "unknown",
+      "publisher_status": "community"
+    }
   }
 ]
